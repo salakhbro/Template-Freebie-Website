@@ -1,0 +1,76 @@
+.app-container {
+  max-width: 1440px;
+  height: auto;
+  box-shadow: rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px;
+}
+
+main{
+  margin-bottom: 200px;
+}
+
+.style-section {
+  background-color: #F0F0F0;
+  padding: 70px 60px;
+  border-radius: 40px;
+  max-width: 1240px;
+  margin: 50px auto;
+  font-family: 'Integral CF', sans-serif;
+}
+
+.style-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 60px;
+  color: #000;
+}
+
+.style-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 20px;
+}
+
+.style-card {
+  position: relative;
+  height: 289px;
+  background-color: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-label {
+  position: absolute;
+  top: 25px;
+  left: 35px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  z-index: 2;
+}
+
+.style-card img {
+  width: 100%;
+  height: 100%;
+
+  transition: transform 0.3s ease;
+}
+
+.style-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-small {
+  width: 400px;
+}
+
+.card-large {
+  width: 700px;
+}
+
+.card-larges {
+  position: relative;
+  width: 700px;
+  right: 300px;
+}

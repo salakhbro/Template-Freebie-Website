@@ -1,0 +1,276 @@
+.footer-container {
+    width: 100%;
+    background-color: #F0F0F0;
+    margin-top: auto;
+    font-family: sans-serif;
+}
+
+.newsletter-section {
+    max-width: 1240px;
+    margin: 0 auto;
+    background-color: #000;
+    border-radius: 20px;
+    padding: 36px 64px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -80px;
+}
+
+.newsletter-content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.newsletter-title {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 900;
+    width: 50%;
+    line-height: 1.1;
+}
+
+.newsletter-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 350px;
+}
+
+.input-with-icon {
+    background: #fff;
+    border-radius: 30px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-with-icon input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.subscribe-btn {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+    background: #e0e0e0;
+}
+
+.footer-main {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 900;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.brand-desc {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.social-icon.active {
+    background: #000;
+    color: #fff;
+}
+
+.footer-links h4 {
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.footer-links li:hover {
+    color: #000;
+}
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.copyright {
+    color: #666;
+    font-size: 14px;
+}
+
+.payment-methods {
+    display: flex;
+    gap: 10px;
+}
+
+.payment-card {
+    background: #fff;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #eee;
+    color: #000;
+}
+
+.footer-container {
+    width: 100%;
+    background-color: #F0F0F0;
+    margin-top: 150px;
+    position: relative;
+    clear: both;
+}
+
+.footer-container {
+  width: 100%;
+  margin-top: auto;
+}
+
+.twitter {
+    color: #000;
+    font-size: 25px;
+}
+
+.facebook {
+    color: #000;
+    font-size: 25px;
+}
+
+.instagram {
+    color: #000;
+    font-size: 25px;
+}
+
+.github {
+    color: #000;
+    font-size: 25px;
+}
+
+.twit-ter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.face-book {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    border: 1px solid #ccc;
+    color: #000;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.inst-agram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    border: 1px solid #ccc;
+    color: #000;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.git-hub {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    border: 1px solid #ccc;
+    color: #000;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.twit-ter:hover {
+    background: aqua;
+}
+.inst-agram:hover {
+    background: aqua;
+}
+.face-book:hover {
+    background: aqua;
+}
+
+.git-hub:hover {
+    background: aqua;
+}

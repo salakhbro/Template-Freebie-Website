@@ -1,0 +1,129 @@
+.header-jsx {
+    width: 1440px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sign-up-now-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1440px;
+    gap: 280px;
+    height: 38px;
+    background: #000;
+}
+
+.sign-up-now-header>h4 {
+    position: relative;
+    left: 300px;
+}
+
+.sign-up-now-header>h4>a {
+    font-family: 'Satoshi', sans-serif;
+    color: #FFFFFF;
+}
+
+.sign-up-now-header>h4 {
+    font-weight: 400;
+    font-family: 'Satoshi', sans-serif;
+    color: #fff;
+    text-decoration: none;
+
+}
+
+.icon {
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.header {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+}
+
+.logo {
+    font-family: 'Integral CF', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #000;
+    cursor: pointer;
+}
+
+.header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    gap: 5px;
+    font-size: 25px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+    text-decoration: none;
+}
+
+.select {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.header-ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    text-decoration: none;
+    gap: 50px;
+}
+
+.nav>.header-ul>li>a {
+    list-style: none;
+    text-decoration: none;
+    color: #000;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+}
+
+.nav>.header-ul>li>a:hover {
+    color: #ccc;
+}
+
+.search {
+    padding: 0px 30px;
+    width: 577px;
+    height: 48px;
+    border-radius: 62px;
+    border: 1px solid #F0F0F0;
+    background: #F0F0F0;
+    outline: none;
+}
+
+.shop-icon {
+    cursor: pointer;
+}
+
+.header-eks {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-left: 400px;
+}
